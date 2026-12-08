@@ -7,7 +7,7 @@ topic: iq
 tags: [iq, agents, azure]
 last_verified: "2026-11-20"
 official_sources:
-  - https://news.microsoft.com/events/ignite/2026/book-of-news/
+  - https://news.microsoft.com/events/ignite/2026/book-of-news/#web-iq-now-generally-available-to-azure-customers
   - https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/
 ---
 
@@ -21,6 +21,17 @@ Web IQ は Web、ニュース、画像、動画などの情報をエージェン
 - Scopes は URL、ドメイン、サイト、パスを含める・除外する設定を提供します。
 - Places と Weather を追加。Commerce は商品 ID、価格、在庫、複数販売者の情報などを構造化して提供する計画です。
 
+## 詳細
+
+### 一つの API で複数の Web 情報を扱う
+Auto は Web、Images、Videos、News、Places、Weather をまとめ、エージェントが必要な外部コンテキストを取得する作業を簡略化します。Auto Advanced は初回の検索結果を評価し、足りない場合にクエリを修正して追加検索を行います。開発者は反復検索の流れを個別に実装せずに、複雑な質問への取得を強化できます。
+
+### 参照先を制御する Scopes
+Web IQ Scopes は特定の URL、ドメイン、サイト、パスを含めたり除外したりする制御を提供します。組織が信頼する情報源や業務上利用可能なサイトに合わせて、エージェントが参照する Web コンテンツを管理できます。
+
+### 専門データ領域
+Places は2億750万件の実世界エンティティを使った位置情報サービスを支援し、Weather は Microsoft の気象情報をエージェントへ提供します。Commerce は400億件を超える商品リストの ID、説明、画像、価格、在庫、販売者別の情報を構造化する計画です。Places と Weather は GA、Commerce は Private Preview です。
+
 ## 提供状況・注意点
 
 Web IQ、Auto、Auto Advanced、Scopes、Places、Weather は GA。Commerce は Private Preview。
@@ -29,5 +40,5 @@ Web IQ、Auto、Auto Advanced、Scopes、Places、Weather は GA。Commerce は 
 
 ## 参考リンク
 
-- [Book of News の Web IQ 節](https://news.microsoft.com/events/ignite/2026/book-of-news/)
+- [Book of News: Web IQ](https://news.microsoft.com/events/ignite/2026/book-of-news/#web-iq-now-generally-available-to-azure-customers)
 - [Web IQ の提供条件を含む Microsoft IQ ブログ](https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/)

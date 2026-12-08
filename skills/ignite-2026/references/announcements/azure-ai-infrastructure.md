@@ -14,6 +14,17 @@ Foundry のオープンウェイトモデルやエージェントを自社の AK
 - Agent Grid はエージェント・モデル・ツール・Azure サービス間の操作へ共通ポリシーを適用。Agent Sandbox extension はエージェント生成コードを VM レベルで隔離し、Flex nodes は Azure 外のサーバーへクラスターを拡張します。
 - 機密コンピューティングには VR72 複数 GPU、Azure Confidential Enclaves、AKS Kata CoCo、Azure Confidential Clean Room を追加します。
 
+## 詳細
+
+### Foundry から AKS へ同じ流れで展開
+Microsoft Foundry で試したオープンウェイトモデルやエージェントを、顧客管理の Azure Kubernetes Service クラスターへ展開する仕組みをプレビューします。チームは既存のインフラ、セキュリティポリシー、ガバナンスを使いながら、コスト、遅延、データ所在地に応じて GPU とリージョンを選べます。Foundry はセットアップを担い、実験から本番まで一貫した開発体験を目指します。
+
+### エージェントを動かすインフラ
+Agent Grid はエージェント、モデル、ツール、Azure サービス間の通信に中央ポリシーを適用します。Agent Sandbox extension for AKS はエージェントが生成したコードを VM レベルで隔離し、Flex nodes は Azure 外のサーバーを同じ AKS クラスターに加えます。Cobalt 200 VM はモデル周辺の CPU 処理を担う選択肢です。
+
+### 機密性と選択肢
+機密コンピューティングでは、複数 GPU にまたがる保護、より小さな信頼境界を持つ Enclaves と confidential containers、複数組織が生データを共有せず分析する Confidential Clean Room をプレビューします。vLLM、Ray、Kubernetes などのオープンソース技術も活用し、基盤や運用要件に合わせた構成を可能にします。
+
 ## 提供状況・注意点
 
 ここに記載した新しい AKS・隔離・機密コンピューティング機能は Preview。Cobalt 200 VM は別の発表として GA です。
@@ -22,4 +33,5 @@ Foundry のオープンウェイトモデルやエージェントを自社の AK
 
 ## 参考リンク
 
-- [Book of News の Azure infrastructure foundation と confidential computing 発表](https://news.microsoft.com/events/ignite/2026/book-of-news/)
+- [Book of News: Azure AI infrastructure](https://news.microsoft.com/events/ignite/2026/book-of-news/#azure-infrastructure-foundation-for-production-ai-applications-and-agents)
+- [Book of News: Azure confidential computing](https://news.microsoft.com/events/ignite/2026/book-of-news/#azure-expands-confidential-computing-for-protecting-highly-sensitive-data)

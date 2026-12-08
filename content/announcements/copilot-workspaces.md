@@ -7,7 +7,7 @@ topic: copilot
 tags: [copilot, agents]
 last_verified: "2026-11-20"
 official_sources:
-  - https://news.microsoft.com/events/ignite/2026/book-of-news/
+  - https://news.microsoft.com/events/ignite/2026/book-of-news/#copilot-workspaces-helps-teams-work-together-with-copilot
   - https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/
 ---
 
@@ -21,11 +21,22 @@ Workspaces はチーム、資料、Copilot を同じ継続的な業務の中に�
 - メンバーが共有資料を編集し、Copilot が変更点、未解決事項、対応が必要な項目を整理します。
 - 個人の Autopilot をワークスペースへ参加させ、人とエージェントで協働する方向性を提示しました。
 
+## 詳細
+
+### チームの文脈を保つ共有空間
+Workspaces は Copilot Notebooks を発展させた共有ワークスペースです。チームメンバーが関連する資料や会話を同じ場所にまとめ、業務の背景を個人のチャット履歴に閉じ込めずに共有できます。Work IQ は進行中の仕事に関連するワークスペースを提案します。
+
+### 変更や次の作業を整理
+メンバーはワークスペース内の資料を共同で編集し、Copilot は変更点、未解決事項、対応が必要な項目を整理します。資料と会話を継続的な作業のコンテキストとして使い、引き継ぎやチーム内の確認を支援します。
+
+### エージェントを協働に加える
+個人の Autopilot をワークスペースへ招き、人とエージェントが共通の文脈で作業する展開も示されました。Workspaces 自体の Frontier 提供と、Autopilot の参加機能の展開時期は別に確認します。共有範囲や資料のアクセス権はチームの既存ルールに沿って管理します。
+
 ## 提供状況・注意点
 
 Workspaces は Copilot アプリの Frontier プログラムで提供。Book of News では Autopilot の Workspaces 参加を「coming soon」と記載しています。共有空間の利用開始と、エージェントの参加機能の展開を分けて確認してください。
 
 ## 参考リンク
 
-- [Book of News の Workspaces 発表](https://news.microsoft.com/events/ignite/2026/book-of-news/)
+- [Book of News: Copilot Workspaces](https://news.microsoft.com/events/ignite/2026/book-of-news/#copilot-workspaces-helps-teams-work-together-with-copilot)
 - [Copilot の協働機能に関する公式ブログ](https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/)

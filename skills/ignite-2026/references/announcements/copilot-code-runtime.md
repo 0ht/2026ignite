@@ -14,6 +14,17 @@ Copilot Managed Runtime が一般提供となり、Copilot Code、Cowork、Copil
 - Copilot Code は自然言語からダッシュボード、トラッカー、アプリを作成。クラウドのプロジェクトをテナント内のサンドボックスで実行します。
 - Agents and Workflows の初期段階として、Copilot Studio のエージェントやワークフローをローカルで作成・編集し、CLI から公開する開発方法を発表しました。
 
+## 詳細
+
+### 作成したアプリを組織の管理下で運用
+Copilot Managed Runtime は Copilot Code、Cowork、Copilot Studio などで作成するアプリのホスティング基盤です。アプリは組織の管理・セキュリティ制御の下で実行され、データを扱う場合は Fabric のデータベース、ストレージ、データ API を組み合わせられます。開発ツールごとに異なる実行基盤を用意せず、アプリの利用と運用をつなぎます。
+
+### Copilot Code で自然言語から構築
+Copilot Code は、ダッシュボード、トラッカー、業務アプリを自然言語で作る Frontier 機能です。クラウド上のプロジェクトをテナント内のサンドボックスで実行し、管理された環境で作成・確認できます。Windows のローカルサンドボックスも発表され、macOS 対応は今後の予定です。
+
+### エージェントと開発ワークフロー
+Agents and Workflows は Copilot Studio のエージェントやワークフローをローカルで作成・編集し、CLI から公開する開発方法を提示します。Managed Runtime の GA と Copilot Code や各開発機能の Preview / Frontier 段階を分け、チームの開発環境と展開条件を確認します。
+
 ## 提供状況・注意点
 
 | 機能 | 発表時点の状況 |
@@ -27,5 +38,6 @@ Runtime の一般提供と、そこに公開する個々のアプリ作成機能
 
 ## 参考リンク
 
-- [Book of News の Code と Managed Runtime 発表](https://news.microsoft.com/events/ignite/2026/book-of-news/)
+- [Book of News: Copilot Code](https://news.microsoft.com/events/ignite/2026/book-of-news/#easily-build-secure-apps-with-copilot-code)
+- [Book of News: Copilot Managed Runtime](https://news.microsoft.com/events/ignite/2026/book-of-news/#copilot-managed-runtime-is-now-generally-available-with-new-capabilities)
 - [Copilot の公式ブログ](https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/)

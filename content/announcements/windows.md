@@ -7,7 +7,10 @@ topic: windows
 tags: [windows, agents, security, governance]
 last_verified: "2026-11-20"
 official_sources:
-  - https://news.microsoft.com/events/ignite/2026/book-of-news/
+  - https://news.microsoft.com/events/ignite/2026/book-of-news/#windows-introduces-controls-that-help-isolate-and-govern-ai-agents
+  - https://news.microsoft.com/events/ignite/2026/book-of-news/#copilot-on-windows-improvements-across-file-operations-pc-diagnostics-and-in-search
+  - https://news.microsoft.com/events/ignite/2026/book-of-news/#new-windows-and-microsoft-intune-capabilities
+  - https://news.microsoft.com/events/ignite/2026/book-of-news/#windows-expands-local-and-hybrid-capabilities
 ---
 
 ## 概要
@@ -19,6 +22,17 @@ official_sources:
 - プロセスコンテナーは COM・IPC、細かなネットワークポリシー、ID の検証によってエージェントやアプリの境界を設定します。
 - Copilot は自然言語でファイルの検索・整理・移動・コピー・名前変更を支援し、端末診断とタスクバーの検索からの利用も拡張します。
 - 管理機能は Windows baseline protection、宣言的な端末管理、幅広いアプリの自動更新、OS の信頼性レポートを追加します。
+
+## 詳細
+
+### エージェントの実行境界
+Windows の Process containers は、COM と IPC の制御、細かなネットワークポリシー、ID の検証によって、実行中のエージェントやアプリの通信先と権限を制限します。Learning and permissive mode は通常の通信を観察し、いきなり強制制限を適用する前にポリシー作成を支援します。コンテナー制御の Preview と、この学習モードの GA を分けて確認します。
+
+### Copilot にローカルの文脈を追加
+Copilot on Windows は自然言語によるローカルファイルの検索、整理、移動、コピー、名前変更を支援します。Windows の診断情報から PC の問題を調べ、説明と推奨する次の操作を提示する機能も発表されました。新しい Windows Search ではタスクバーから Copilot を利用でき、ユーザーの opt-in と IT ポリシーで管理します。
+
+### 更新・管理・信頼性
+Windows Endpoint Security Platform はセキュリティ製品向けの安全な統合基盤として GA。Baseline protection、Experience controls、宣言的デバイス管理、すべての Windows アプリへの自動更新拡張、OS reliability reporting などは Preview または Private Preview として発表されました。Windows Autopatch のレポートは停止エラーや反復する失敗、影響する端末を示し、更新判断を支援します。
 
 ## 提供状況・注意点
 
@@ -32,4 +46,7 @@ Book of News のコンテナー節は新機能群を Preview としつつ、Lear
 
 ## 参考リンク
 
-- [Book of News の Windows 節](https://news.microsoft.com/events/ignite/2026/book-of-news/)
+- [Book of News: AI エージェントの分離と管理](https://news.microsoft.com/events/ignite/2026/book-of-news/#windows-introduces-controls-that-help-isolate-and-govern-ai-agents)
+- [Book of News: Copilot on Windows](https://news.microsoft.com/events/ignite/2026/book-of-news/#copilot-on-windows-improvements-across-file-operations-pc-diagnostics-and-in-search)
+- [Book of News: Windows と Intune](https://news.microsoft.com/events/ignite/2026/book-of-news/#new-windows-and-microsoft-intune-capabilities)
+- [Book of News: Windows のローカル・ハイブリッド機能](https://news.microsoft.com/events/ignite/2026/book-of-news/#windows-expands-local-and-hybrid-capabilities)
